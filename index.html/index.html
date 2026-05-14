@@ -1,0 +1,32 @@
+<html lang="en"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Love 🫶</title>
+    <link rel="stylesheet" href="valentine.css">
+  </head>
+<center>
+  <body>
+    <div id="valentineQuestion"><b>Gia Hân đi chơi cùng anh nhíe</b></div>
+    <button class="answerButton" onclick="location.href='ngaydate.html'">
+      Âu kếch
+    </button>
+    <button class="answerButton" id="noButton">Khồngggggg </button>
+    <br>
+    <img src="https://media.giphy.com/media/3ndAvMC5LFPNMCzq7m/giphy.gif?cid=82a1493bzubzr6rf595z9obsvsmd5ieq13iiszurjg38z3la&ep=v1_gifs_trending&rid=giphy.gif&ct=g" alt="cat asking question" class="responsive">
+
+    <script>
+      document
+        .getElementById("noButton")
+        .addEventListener("click", function () {
+          var yesButton = document.querySelector(
+            'button[onclick*="ngaydate.html"]'
+          );
+          var currentFontSize = parseInt(
+            window.getComputedStyle(yesButton).fontSize
+          );
+          yesButton.style.fontSize = currentFontSize + 10 + "px"; // Increase font size by 5px
+        });
+    </script>
+  </center>
+
+</body></html>
